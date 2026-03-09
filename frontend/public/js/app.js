@@ -1706,6 +1706,7 @@ function updateDeviceList(devices) {
 
         console.log(`[DEVICE] Adding device: ${name} (${device.xrId})`);
         const li = document.createElement('li');
+        li.className = 'device-item';
         li.textContent = `${name}`;
         deviceListElement.appendChild(li);
 
@@ -1800,7 +1801,7 @@ function addMessageToHistory(message) {
 
     // Add to UI
     const el = document.createElement('div');
-    el.className = `message ${msg.priority}`;
+    el.className = `message-item ${msg.priority === 'urgent' ? 'urgent' : ''}`;
     el.innerHTML = `
 <div class="message-header">
 <div class="sender-info">
@@ -1834,7 +1835,7 @@ function loadMessageHistory(roomId = null) {
 
     history.forEach(msg => {
         const el = document.createElement('div');
-        el.className = `message ${msg.priority}`;
+        el.className = `message-item ${msg.priority === 'urgent' ? 'urgent' : ''}`;
         el.innerHTML = `
 <div class="message-header">
 <div class="sender-info">
