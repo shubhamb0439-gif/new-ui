@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UI Test - Sci-Fi Theme</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/public/css/futuristic-theme.css?v=2.0">
+    <style>
+        body {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 30px;
+            padding: 40px;
+        }
+        .test-card {
+            max-width: 600px;
+            width: 100%;
+        }
+        .success-msg {
+            font-family: 'Orbitron', monospace;
+            font-size: 36px;
+            font-weight: 900;
+            text-align: center;
+            background: var(--gradient-cyber);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: neonPulse 2s ease-in-out infinite;
+        }
+        .test-info {
+            font-family: 'Rajdhani', sans-serif;
+            font-size: 18px;
+            color: var(--text-bright);
+            text-align: center;
+            line-height: 1.8;
+        }
+    </style>
+</head>
+<body>
+    <div class="cyber-grid"></div>
+
+    <h1 class="success-msg">🎉 NEW UI IS ACTIVE! 🎉</h1>
+
+    <div class="glass-panel test-card">
+        <h2 class="neon-text" style="font-family: 'Orbitron', monospace; font-size: 24px; margin-bottom: 20px;">UI Features Working:</h2>
+        <div class="test-info">
+            <p>✅ Cyber Grid Background</p>
+            <p>✅ Glass-morphism Panels</p>
+            <p>✅ Neon Text Effects</p>
+            <p>✅ Gradient Colors (Cyan → Magenta)</p>
+            <p>✅ Futuristic Fonts (Orbitron & Rajdhani)</p>
+            <p>✅ Smooth Animations</p>
+        </div>
+    </div>
+
+    <button class="neon-button">TEST BUTTON - HOVER ME!</button>
+
+    <div class="holographic-card test-card">
+        <h3 style="font-family: 'Orbitron', monospace; color: var(--primary-glow); margin-bottom: 15px;">Holographic Card</h3>
+        <p style="font-family: 'Rajdhani', sans-serif; color: var(--text-medium);">
+            This card has a holographic scan effect. Move your mouse over it to see the shine animation!
+        </p>
+    </div>
+
+    <div class="test-info" style="max-width: 600px;">
+        <p style="color: var(--accent-glow); font-weight: 700;">
+            If you can see this page with neon effects, animated grid, and glowing text,
+            then the new UI is successfully loaded!
+        </p>
+        <p style="margin-top: 20px;">
+            Now go back to your main pages (index.html, device.html, etc.) and do a
+            <strong style="color: var(--primary-glow);">HARD REFRESH</strong>:
+        </p>
+        <p style="color: var(--warning-glow); font-family: 'Orbitron', monospace; font-size: 20px; margin-top: 15px;">
+            Ctrl + Shift + R (Windows/Linux)<br>
+            Cmd + Shift + R (Mac)
+        </p>
+    </div>
+</body>
+</html>
